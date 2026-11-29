@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nelo Browser</string>
+    <string name="hint_address">Search with Google or type a URL</string>
+    <string name="home_tag">Fast. Private. Smooth.</string>
+    <string name="home_search">Search with Google</string>
+    <string name="searching">Searching…</string>
+    <string name="offline_title">You’re offline</string>
+    <string name="offline_text">Check your connection. I’ll reload the page as soon as you’re back online.</string>
+    <string name="error_title">Can’t open this page</string>
+    <string name="error_ssl">The connection isn’t secure, so Nelo blocked this page.</string>
+    <string name="retry">Try again</string>
+    <string name="new_tab">New tab</string>
+    <string name="tabs">Tabs</string>
+    <string name="reload">Reload</string>
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="home">Home</string>
+    <string name="menu">Menu</string>
+    <string name="close">Close</string>
+    <string name="menu_turbo">Turbo mode</string>
+    <string name="menu_turbo_sub">Skips images for lighter, faster pages</string>
+    <string name="menu_shield">Privacy Shield</string>
+    <string name="menu_shield_sub">HTTPS first, no third-party cookies, Do Not Track</string>
+    <string name="menu_clear">Clear browsing data</string>
+    <string name="menu_about">About Nelo</string>
+    <string name="menu_policy">Privacy Policy</string>
+    <string name="turbo_on_title">Turbo mode is on</string>
+    <string name="turbo_on_text">Images are skipped so pages load lighter and faster. You can turn it off anytime.</string>
+    <string name="shield_on_title">Privacy Shield is on</string>
+    <string name="shield_on_text">Nelo upgrades sites to HTTPS, blocks third-party cookies and sends Do Not Track signals.</string>
+    <string name="shield_off_title">Privacy Shield is off</string>
+    <string name="shield_off_text">Turn it on from the menu to protect your browsing.</string>
+    <string name="clear_confirm_title">Clear browsing data?</string>
+    <string name="clear_confirm_text">Cookies, cache and site data will be deleted from this device.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="cleared_title">All clean</string>
+    <string name="cleared_text">Cookies, cache and site data were deleted from your device.</string>
+    <string name="ok">OK</string>
+    <string name="download_started">Downloading %1$s</string>
+    <string name="download_failed">Couldn’t start the download</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_desc">A fast, secure and smooth browser that searches with Google.</string>
+    <string name="about_disclaimer_title">Disclaimer</string>
+    <string name="about_disclaimer">Nelo Browser is an independent product. It is not developed, sponsored, affiliated with or endorsed by Google LLC. “Google” is a registered trademark of Google LLC.</string>
+    <string name="policy_title">Privacy Policy</string>
+    <string name="policy_html"><![CDATA[
+<p><i>Last updated: 29 November 2026</i></p>
+<h3>1. Who we are</h3>
+<p>Nelo Browser is an independent web browser for Android. Contact: <b>[your contact email]</b>. Nelo does not collect personal data, so no personal data about you reaches us.</p>
+<h3>2. What Nelo does not do</h3>
+<p>Nelo does not collect, store or sell your personal data or your browsing history on its own servers. Nelo has no accounts, no analytics, no advertising, no trackers and no crash reporting.</p>
+<h3>3. What stays on your device</h3>
+<p>Cookies, cache, site data and your settings (Turbo mode, Privacy Shield) are stored locally on your device by the browser engine and the app. Open tabs are not saved. Downloaded files are saved by Android in your Downloads folder. You can delete this data at any time with “Clear browsing data” in the menu, from Android settings, or by uninstalling the app.</p>
+<h3>4. Third parties</h3>
+<p>When you search, you interact directly with Google (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>). When you visit a website, you interact directly with that site, which has its own privacy policy and may set its own cookies. Nelo does not control these third parties.</p>
+<p>Nelo is built on Android System WebView, a browser engine provided and updated by Google. Safe Browsing protection is enabled: the engine may send partial, hashed representations of visited addresses to Google to warn you about dangerous sites.</p>
+<h3>5. Security</h3>
+<p>Nelo tries HTTPS first (with Privacy Shield), blocks pages with invalid certificates, blocks mixed content, and does not let websites use your camera, microphone or location. Pop-ups require your tap.</p>
+<h3>6. Your rights under the GDPR</h3>
+<p>You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20), objection (Art. 21) and to withdraw consent at any time (Art. 7). Because the data created by using Nelo stays on your device, you can exercise most of these rights yourself by viewing and deleting it locally. For data held by Google or by websites, contact them directly. You can also contact us at the address above, and you have the right to lodge a complaint with your data protection authority (in Romania: ANSPDCP, <a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+<h3>7. Children</h3>
+<p>Nelo is not directed at children under 16 and we do not knowingly collect data from them.</p>
+<h3>8. Changes</h3>
+<p>If this policy changes, the new version will be published in the app with a new date.</p>
+]]></string>
+</resources>

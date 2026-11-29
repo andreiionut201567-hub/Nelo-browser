@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nelo Browser</string>
+    <string name="hint_address">Caută cu Google sau scrie o adresă</string>
+    <string name="home_tag">Rapid. Privat. Fluid.</string>
+    <string name="home_search">Caută cu Google</string>
+    <string name="searching">Caut…</string>
+    <string name="offline_title">Ești offline</string>
+    <string name="offline_text">Verifică conexiunea. Reîncarc pagina imediat ce revii online.</string>
+    <string name="error_title">Nu pot deschide pagina</string>
+    <string name="error_ssl">Conexiunea nu este sigură, așa că Nelo a blocat pagina.</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="new_tab">Filă nouă</string>
+    <string name="tabs">File</string>
+    <string name="reload">Reîncarcă</string>
+    <string name="back">Înapoi</string>
+    <string name="forward">Înainte</string>
+    <string name="home">Acasă</string>
+    <string name="menu">Meniu</string>
+    <string name="close">Închide</string>
+    <string name="menu_turbo">Mod Turbo</string>
+    <string name="menu_turbo_sub">Sare peste imagini pentru pagini mai ușoare și mai rapide</string>
+    <string name="menu_shield">Scut de confidențialitate</string>
+    <string name="menu_shield_sub">HTTPS întâi, fără cookie-uri terțe, Do Not Track</string>
+    <string name="menu_clear">Șterge datele de navigare</string>
+    <string name="menu_about">Despre Nelo</string>
+    <string name="menu_policy">Politica de confidențialitate</string>
+    <string name="turbo_on_title">Modul Turbo este activ</string>
+    <string name="turbo_on_text">Imaginile sunt sărite ca paginile să se încarce mai ușor și mai rapid. Îl poți opri oricând.</string>
+    <string name="shield_on_title">Scutul de confidențialitate este activ</string>
+    <string name="shield_on_text">Nelo trece site-urile pe HTTPS, blochează cookie-urile terțe și trimite semnale Do Not Track.</string>
+    <string name="shield_off_title">Scutul de confidențialitate este oprit</string>
+    <string name="shield_off_text">Activează-l din meniu ca să-ți protejezi navigarea.</string>
+    <string name="clear_confirm_title">Ștergi datele de navigare?</string>
+    <string name="clear_confirm_text">Cookie-urile, cache-ul și datele site-urilor vor fi șterse de pe acest dispozitiv.</string>
+    <string name="clear">Șterge</string>
+    <string name="cancel">Anulează</string>
+    <string name="cleared_title">Totul e curat</string>
+    <string name="cleared_text">Cookie-urile, cache-ul și datele site-urilor au fost șterse de pe dispozitiv.</string>
+    <string name="ok">OK</string>
+    <string name="download_started">Se descarcă %1$s</string>
+    <string name="download_failed">Nu am putut porni descărcarea</string>
+    <string name="about_title">Despre</string>
+    <string name="about_version">Versiunea %1$s</string>
+    <string name="about_desc">Un browser rapid, securizat și fluid, care caută cu Google.</string>
+    <string name="about_disclaimer_title">Declarație de neafiliere</string>
+    <string name="about_disclaimer">Nelo Browser este un produs independent. Nu este dezvoltat, sponsorizat, afiliat sau aprobat de Google LLC. „Google” este o marcă înregistrată a Google LLC.</string>
+    <string name="policy_title">Politica de confidențialitate</string>
+    <string name="policy_html"><![CDATA[
+<p><i>Ultima actualizare: 29 noiembrie 2026</i></p>
+<h3>1. Cine suntem</h3>
+<p>Nelo Browser este un browser web independent pentru Android. Contact: <b>[emailul tău de contact]</b>. Nelo nu colectează date personale, deci nicio dată personală despre tine nu ajunge la noi.</p>
+<h3>2. Ce NU face Nelo</h3>
+<p>Nelo nu colectează, nu stochează și nu vinde datele tale personale sau istoricul de navigare pe servere proprii. Nelo nu are conturi, analiză, reclame, trackere sau raportare de erori.</p>
+<h3>3. Ce rămâne pe dispozitivul tău</h3>
+<p>Cookie-urile, cache-ul, datele site-urilor și setările tale (Mod Turbo, Scut de confidențialitate) sunt stocate local, pe dispozitiv, de motorul browserului și de aplicație. Filele deschise nu sunt salvate. Fișierele descărcate sunt salvate de Android în folderul Descărcări. Poți șterge aceste date oricând din „Șterge datele de navigare” din meniu, din setările Android sau dezinstalând aplicația.</p>
+<h3>4. Terți</h3>
+<p>Când cauți, interacționezi direct cu Google (<a href="https://policies.google.com/privacy">Politica de confidențialitate Google</a>). Când vizitezi un site, interacționezi direct cu acel site, care are propria politică de confidențialitate și poate seta propriile cookie-uri. Nelo nu controlează acești terți.</p>
+<p>Nelo se bazează pe Android System WebView, un motor de browser furnizat și actualizat de Google. Protecția Safe Browsing este activă: motorul poate trimite către Google reprezentări parțiale, de tip hash, ale adreselor vizitate, pentru a te avertiza despre site-uri periculoase.</p>
+<h3>5. Securitate</h3>
+<p>Nelo încearcă mai întâi HTTPS (cu Scutul activ), blochează paginile cu certificate invalide, blochează conținutul mixt și nu permite site-urilor să-ți folosească camera, microfonul sau locația. Ferestrele pop-up necesită atingerea ta.</p>
+<h3>6. Drepturile tale conform GDPR</h3>
+<p>Ai dreptul de acces (art. 15), de rectificare (art. 16), de ștergere (art. 17), de restricționare a prelucrării (art. 18), la portabilitatea datelor (art. 20), de opoziție (art. 21) și de a-ți retrage consimțământul oricând (art. 7). Deoarece datele create prin folosirea Nelo rămân pe dispozitivul tău, poți exercita singur majoritatea acestor drepturi, vizualizându-le și ștergându-le local. Pentru datele deținute de Google sau de site-uri, contactează-le direct. Ne poți contacta și la adresa de mai sus, iar ai dreptul de a depune o plângere la autoritatea de protecție a datelor (în România: ANSPDCP, <a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
+<h3>7. Copii</h3>
+<p>Nelo nu se adresează copiilor sub 16 ani și nu colectăm cu bună știință date de la ei.</p>
+<h3>8. Modificări</h3>
+<p>Dacă această politică se schimbă, noua versiune va fi publicată în aplicație, cu o dată nouă.</p>
+]]></string>
+</resources>
