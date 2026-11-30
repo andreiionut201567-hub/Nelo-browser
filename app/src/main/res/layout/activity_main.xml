@@ -13,6 +13,7 @@
         android:orientation="vertical">
 
         <LinearLayout
+            android:id="@+id/addressBar"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:layout_marginStart="12dp"
@@ -76,6 +77,7 @@
             app:trackThickness="3dp" />
 
         <FrameLayout
+            android:id="@+id/content"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1">
@@ -100,9 +102,11 @@
                 <com.nelo.browser.MascotView
                     android:id="@+id/homeMascot"
                     android:layout_width="260dp"
-                    android:layout_height="260dp" />
+                    android:layout_height="260dp"
+                    app:mascotRadius="40dp" />
 
                 <TextView
+                    android:id="@+id/homeTitle"
                     style="@style/Nelo.Title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -110,6 +114,7 @@
                     android:textSize="30sp" />
 
                 <TextView
+                    android:id="@+id/homeTag"
                     style="@style/Nelo.Body"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -193,6 +198,7 @@
         </FrameLayout>
 
         <LinearLayout
+            android:id="@+id/navBar"
             android:layout_width="match_parent"
             android:layout_height="56dp"
             android:layout_margin="12dp"
@@ -264,6 +270,56 @@
                 android:contentDescription="@string/menu"
                 android:src="@drawable/ic_menu" />
         </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lockLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:visibility="gone">
+
+        <com.nelo.browser.MascotView
+            android:id="@+id/lockMascot"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            app:mascotRadius="36dp" />
+
+        <TextView
+            style="@style/Nelo.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/locked_title" />
+
+        <TextView
+            style="@style/Nelo.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/locked_text" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUnlock"
+            style="@style/Nelo.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/unlock" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLockTabs"
+            style="@style/Nelo.ButtonOutline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/tabs" />
     </LinearLayout>
 
     <FrameLayout

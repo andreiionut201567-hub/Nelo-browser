@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Nelo Browser</string>
-    <string name="hint_address">Search with Google or type a URL</string>
     <string name="home_tag">Fast. Private. Smooth.</string>
-    <string name="home_search">Search with Google</string>
+    <string name="home_search">Search with %1$s</string>
+    <string name="hint_address">Search with %1$s or type a URL</string>
     <string name="searching">Searching…</string>
     <string name="offline_title">You’re offline</string>
     <string name="offline_text">Check your connection. I’ll reload the page as soon as you’re back online.</string>
     <string name="error_title">Can’t open this page</string>
     <string name="error_ssl">The connection isn’t secure, so Nelo blocked this page.</string>
+    <string name="err_https_only">This site has no secure connection, so HTTPS-only mode blocked it.</string>
     <string name="retry">Try again</string>
     <string name="new_tab">New tab</string>
     <string name="tabs">Tabs</string>
@@ -18,52 +19,247 @@
     <string name="home">Home</string>
     <string name="menu">Menu</string>
     <string name="close">Close</string>
-    <string name="menu_turbo">Turbo mode</string>
-    <string name="menu_turbo_sub">Skips images for lighter, faster pages</string>
-    <string name="menu_shield">Privacy Shield</string>
-    <string name="menu_shield_sub">HTTPS first, no third-party cookies, Do Not Track</string>
-    <string name="menu_clear">Clear browsing data</string>
-    <string name="menu_about">About Nelo</string>
-    <string name="menu_policy">Privacy Policy</string>
-    <string name="turbo_on_title">Turbo mode is on</string>
-    <string name="turbo_on_text">Images are skipped so pages load lighter and faster. You can turn it off anytime.</string>
-    <string name="shield_on_title">Privacy Shield is on</string>
-    <string name="shield_on_text">Nelo upgrades sites to HTTPS, blocks third-party cookies and sends Do Not Track signals.</string>
-    <string name="shield_off_title">Privacy Shield is off</string>
-    <string name="shield_off_text">Turn it on from the menu to protect your browsing.</string>
-    <string name="clear_confirm_title">Clear browsing data?</string>
-    <string name="clear_confirm_text">Cookies, cache and site data will be deleted from this device.</string>
-    <string name="clear">Clear</string>
     <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="clear">Clear</string>
+    <string name="download">Download</string>
+    <string name="unlock">Unlock</string>
+    <string name="unlock_title">Unlock Nelo</string>
+    <string name="locked_title">Nelo is locked</string>
+    <string name="locked_text">Unlock with your fingerprint, face or screen lock to continue.</string>
     <string name="cleared_title">All clean</string>
     <string name="cleared_text">Cookies, cache and site data were deleted from your device.</string>
-    <string name="ok">OK</string>
+    <string name="clear_confirm_title">Clear browsing data?</string>
+    <string name="clear_confirm_text">Cookies, cache and site data will be deleted from this device.</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About Nelo</string>
+    <string name="menu_policy">Privacy Policy</string>
+    <string name="menu_turbo">Turbo mode</string>
+    <string name="menu_turbo_sub">Skips images for lighter, faster pages</string>
+    <string name="menu_security">Security level</string>
+    <string name="menu_security_sub">Choose how strict Nelo is</string>
+    <string name="menu_clear">Clear browsing data</string>
+    <string name="new_incognito">New incognito tab</string>
+    <string name="incognito_sub">Nothing is saved: no history, cookies or cache</string>
+    <string name="incognito_title">Incognito</string>
+    <string name="incognito_tag">Nothing is saved in this tab.</string>
+    <string name="incognito_label">Incognito</string>
+    <string name="incognito_note">Incognito tabs use a separate, temporary profile that is deleted when you close them. Screenshots are blocked in these tabs. Your network provider and the sites you visit can still see your activity.</string>
+    <string name="clear_now_sub">Delete cookies, cache and site data now</string>
+    <string name="menu_translate">Translate page</string>
+    <string name="menu_show_original">Show original</string>
+    <string name="menu_desktop">Desktop site</string>
+    <string name="menu_adblock_site">Ad blocker for this site</string>
+    <string name="kid_tag">Kid mode is on.</string>
+    <string name="turbo_on_title">Turbo mode is on</string>
+    <string name="turbo_on_text">Images are skipped so pages load lighter and faster. You can turn it off anytime.</string>
+    <string name="shield_title">Security: %1$s</string>
+    <string name="shield_text">Nelo upgrades sites to HTTPS, blocks third-party cookies, blocks ads and trackers and sends Do Not Track signals, depending on your level.</string>
+    <string name="security_settings">Security settings</string>
+    <string name="http_title">This page isn’t secure</string>
+    <string name="http_text">The connection to this site is not encrypted. Anyone on the network could read or change what you send. Don’t enter passwords or personal data here.</string>
+    <string name="level_custom">Custom</string>
+    <string name="level_std">Standard</string>
+    <string name="level_std_sub">Basic protection, ad blocker on</string>
+    <string name="level_enh">Enhanced</string>
+    <string name="level_enh_sub">HTTPS first, third-party cookies blocked, Do Not Track</string>
+    <string name="level_strict">Strict</string>
+    <string name="level_strict_sub">HTTPS only, history cleared on exit, stronger blocking</string>
+    <string name="level_max">Maximum</string>
+    <string name="level_max_sub">Strict and JavaScript off. Some pages may not work.</string>
+    <string name="level_custom_note">Your settings are custom. Choose a preset above to reset them.</string>
+    <string name="risk_title">Dangerous site blocked</string>
+    <string name="risk_text">Google Safe Browsing marked this page as %1$s. Nelo stopped it to protect your device.</string>
+    <string name="back_safety">Go back to safety</string>
+    <string name="threat_malware">malware</string>
+    <string name="threat_phishing">a phishing site</string>
+    <string name="threat_unwanted">unwanted software</string>
+    <string name="threat_other">a security risk</string>
+    <string name="dl_risky_title">Risky file</string>
+    <string name="dl_risky_text">“%1$s” can run code on your phone. Download it only if you trust the site it came from.</string>
+    <string name="dl_anyway">Download anyway</string>
+    <string name="dl_ask_title">Download file?</string>
+    <string name="dl_http_title">Download blocked</string>
+    <string name="dl_http_text">This file comes over an unencrypted connection, which Nelo blocks. You can change this in Settings → Protection.</string>
     <string name="download_started">Downloading %1$s</string>
     <string name="download_failed">Couldn’t start the download</string>
+    <string name="dl_failed">Failed</string>
+    <string name="dl_paused">Paused</string>
+    <string name="dl_progress">%1$d%%</string>
+    <string name="dl_pending">Starting…</string>
+    <string name="dl_empty">No downloads yet. Files you download will appear here.</string>
+    <string name="kid_block_title">Blocked by kid mode</string>
+    <string name="kid_block_text">This content isn’t allowed in kid mode. A grown-up can turn kid mode off in Settings after unlocking with a fingerprint or screen lock.</string>
+    <string name="kid_need_lock">Set up a fingerprint or screen lock on your phone first, so kid mode can be protected.</string>
+    <string name="adult_title">Adult content</string>
+    <string name="adult_text">“%1$s” may contain adult or disturbing content. Are you 18 or older and want to continue?</string>
+    <string name="adult_yes">Yes, I’m 18+</string>
+    <string name="adult_no">No, go back</string>
+    <string name="incog_unsupported_title">Incognito isn’t available</string>
+    <string name="incog_unsupported_text">Your Android System WebView doesn’t support separate private profiles. Update WebView from the Play Store and try again.</string>
+    <string name="lock_need_setup">Set up a fingerprint, face or screen lock on your phone first.</string>
+    <string name="translate_title">Translate this page</string>
+    <string name="translate_text">The page address is sent to Google Translate to translate the page. Nelo doesn’t store it.</string>
+    <string name="translate_choose">Choose language</string>
+    <string name="translate_to">Translate to</string>
+    <string name="tab_lock">Lock tab</string>
+    <string name="tab_unlock_remove">Remove tab lock</string>
+    <string name="close_tab">Close tab</string>
+    <string name="group_add">Add to group</string>
+    <string name="group_change">Move to another group</string>
+    <string name="group_remove">Remove from group</string>
+    <string name="group_new">New group</string>
+    <string name="group_name">Group name</string>
+    <string name="group_choose">Choose a group</string>
+    <string name="group_default">Group %1$d</string>
+    <string name="tabs_hint">Long-press a tab for options: groups, lock or close.</string>
+    <string name="groups_note">Groups keep related tabs together. With “Restore tabs” on, your tabs and groups are back when you reopen Nelo.</string>
     <string name="about_title">About</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_desc">A fast, secure and smooth browser that searches with Google.</string>
     <string name="about_disclaimer_title">Disclaimer</string>
     <string name="about_disclaimer">Nelo Browser is an independent product. It is not developed, sponsored, affiliated with or endorsed by Google LLC. “Google” is a registered trademark of Google LLC.</string>
+    <string name="set_general">General</string>
+    <string name="set_general_sub">Mascot, turbo mode, reset</string>
+    <string name="set_layout">Layout</string>
+    <string name="set_layout_sub">Position of the address and navigation bars</string>
+    <string name="set_fonts">Fonts and text</string>
+    <string name="set_fonts_sub">Interface font, web font, text size</string>
+    <string name="set_search">Search engine</string>
+    <string name="set_search_sub">Google, Bing, DuckDuckGo and more</string>
+    <string name="set_language">Language</string>
+    <string name="set_language_sub">App language and page translation</string>
+    <string name="set_security">Security</string>
+    <string name="set_security_sub">Levels: Standard to Maximum, and advanced options</string>
+    <string name="set_protection">Malware and risk protection</string>
+    <string name="set_protection_sub">Warnings for risky files and sites</string>
+    <string name="set_adblock">Ad blocker</string>
+    <string name="set_adblock_sub">Blocks ads and trackers on your device</string>
+    <string name="set_kid">Kid mode</string>
+    <string name="set_kid_sub">Blocks inappropriate content, protected by your lock</string>
+    <string name="set_privacy">Privacy and incognito</string>
+    <string name="set_privacy_sub">Incognito, clear data on exit</string>
+    <string name="set_lock">App lock</string>
+    <string name="set_lock_sub">Fingerprint, face or screen lock</string>
+    <string name="set_downloads">Downloads</string>
+    <string name="set_downloads_sub">Wi-Fi only, ask before downloading</string>
+    <string name="set_tabs">Tabs and groups</string>
+    <string name="set_tabs_sub">Restore tabs after restart</string>
+    <string name="sec_info">Information</string>
+    <string name="sec_mascot">Mascot</string>
+    <string name="sec_speed">Speed</string>
+    <string name="sec_reset">Reset</string>
+    <string name="sec_level">Security level</string>
+    <string name="sec_advanced">Advanced</string>
+    <string name="sec_warnings">Warnings</string>
+    <string name="sec_adult">Adult content</string>
+    <string name="sec_data">Data</string>
+    <string name="idle_delay">Mascot sleeps after</string>
+    <string name="never">Never</string>
+    <string name="reset_all">Reset all settings</string>
+    <string name="reset_all_sub">Back to the default values</string>
+    <string name="reset_confirm">All Nelo settings will return to their default values. Your browsing data is not deleted.</string>
+    <string name="reset_yes">Reset</string>
+    <string name="bar_position">Bar position</string>
+    <string name="bar_top">Top</string>
+    <string name="bar_top_sub">Address bar at the top, like most browsers</string>
+    <string name="bar_bottom">Bottom</string>
+    <string name="bar_bottom_sub">Address bar and navigation at the bottom, easier to reach</string>
+    <string name="font_ui">Interface font</string>
+    <string name="font_web">Web font</string>
+    <string name="font_default">Default</string>
+    <string name="text_size">Text size</string>
+    <string name="font_note">Web font only applies to pages that don’t set their own font. Text size applies to the whole page.</string>
+    <string name="search_engine">Search engine</string>
+    <string name="safe_supported">Safe search supported</string>
+    <string name="search_note">When Kid mode is on, only engines with safe search are used, and Google is used by default.</string>
+    <string name="lang_app">App language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_translate">Translate pages to</string>
+    <string name="lang_auto">Ask each time</string>
+    <string name="translate_note">Use “Translate page” in the menu. The page address is sent to Google Translate.</string>
+    <string name="https_first">HTTPS first</string>
+    <string name="https_first_sub">Upgrade http:// addresses to https://</string>
+    <string name="https_only">HTTPS only</string>
+    <string name="https_only_sub">Block sites that have no secure connection</string>
+    <string name="block_tp">Block third-party cookies</string>
+    <string name="block_tp_sub">Stops many trackers that follow you between sites</string>
+    <string name="dnt">Do Not Track</string>
+    <string name="dnt_sub">Sends Do Not Track and Global Privacy Control signals</string>
+    <string name="js_on">JavaScript</string>
+    <string name="js_on_sub">Turn off to make pages simpler and safer (some pages may break)</string>
+    <string name="clear_exit">Clear data on exit</string>
+    <string name="clear_exit_sub">Deletes cookies, cache and site data when you close Nelo</string>
+    <string name="protect_intro">Nelo uses Google Safe Browsing to warn you about malware, phishing and unwanted software. Protection is on by default.</string>
+    <string name="protect_note">Nelo can’t scan files for viruses by itself. Install apps only from trusted sources.</string>
+    <string name="risk_warn">Risk warnings</string>
+    <string name="risk_warn_sub">Warn before risky files and HTTP pages</string>
+    <string name="dl_https_only">Block insecure downloads</string>
+    <string name="dl_https_only_sub">Don’t download files over http://</string>
+    <string name="adblock_on">Ad blocker</string>
+    <string name="adblock_on_sub">Blocks ads, trackers and pop-up scripts</string>
+    <string name="adblock_count">Blocked so far: %1$d</string>
+    <string name="adblock_note">You can turn the ad blocker off for one site from the menu. Ads served from the same domain as the page can’t be blocked.</string>
+    <string name="kid_mode">Kid mode</string>
+    <string name="kid_mode_sub">Blocks adult and gambling sites and inappropriate searches</string>
+    <string name="kid_note">In kid mode: incognito tabs are closed, risky downloads are blocked, the ad blocker is on, and settings can only be opened after unlocking with a fingerprint or screen lock. Filtering is not perfect; supervise young children.</string>
+    <string name="adult_warn">Adult site warning</string>
+    <string name="adult_warn_sub">Ask 18+ confirmation before opening adult sites</string>
+    <string name="app_lock">Lock Nelo</string>
+    <string name="app_lock_sub">Ask for fingerprint, face or screen lock</string>
+    <string name="lock_after">Lock after</string>
+    <string name="immediately">Immediately</string>
+    <string name="lock_note">Nelo uses your phone’s own lock. Nelo never sees or stores your fingerprint or face.</string>
+    <string name="dl_wifi">Wi-Fi only</string>
+    <string name="dl_wifi_sub">Start downloads only on Wi-Fi</string>
+    <string name="dl_ask">Ask before downloading</string>
+    <string name="dl_ask_sub">Show a confirmation for every file</string>
+    <string name="restore_tabs">Restore tabs</string>
+    <string name="restore_tabs_sub">Reopen your tabs and groups after restart</string>
     <string name="policy_title">Privacy Policy</string>
     <string name="policy_html"><![CDATA[
-<p><i>Last updated: 29 November 2026</i></p>
-<h3>1. Who we are</h3>
-<p>Nelo Browser is an independent web browser for Android. Contact: <b>[your contact email]</b>. Nelo does not collect personal data, so no personal data about you reaches us.</p>
-<h3>2. What Nelo does not do</h3>
-<p>Nelo does not collect, store or sell your personal data or your browsing history on its own servers. Nelo has no accounts, no analytics, no advertising, no trackers and no crash reporting.</p>
-<h3>3. What stays on your device</h3>
-<p>Cookies, cache, site data and your settings (Turbo mode, Privacy Shield) are stored locally on your device by the browser engine and the app. Open tabs are not saved. Downloaded files are saved by Android in your Downloads folder. You can delete this data at any time with “Clear browsing data” in the menu, from Android settings, or by uninstalling the app.</p>
-<h3>4. Third parties</h3>
-<p>When you search, you interact directly with Google (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>). When you visit a website, you interact directly with that site, which has its own privacy policy and may set its own cookies. Nelo does not control these third parties.</p>
-<p>Nelo is built on Android System WebView, a browser engine provided and updated by Google. Safe Browsing protection is enabled: the engine may send partial, hashed representations of visited addresses to Google to warn you about dangerous sites.</p>
-<h3>5. Security</h3>
-<p>Nelo tries HTTPS first (with Privacy Shield), blocks pages with invalid certificates, blocks mixed content, and does not let websites use your camera, microphone or location. Pop-ups require your tap.</p>
-<h3>6. Your rights under the GDPR</h3>
-<p>You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20), objection (Art. 21) and to withdraw consent at any time (Art. 7). Because the data created by using Nelo stays on your device, you can exercise most of these rights yourself by viewing and deleting it locally. For data held by Google or by websites, contact them directly. You can also contact us at the address above, and you have the right to lodge a complaint with your data protection authority (in Romania: ANSPDCP, <a href="https://www.dataprotection.ro">dataprotection.ro</a>).</p>
-<h3>7. Children</h3>
-<p>Nelo is not directed at children under 16 and we do not knowingly collect data from them.</p>
-<h3>8. Changes</h3>
-<p>If this policy changes, the new version will be published in the app with a new date.</p>
+<p><i>Data ultimei actualizări: 30 noiembrie 2026</i></p>
+<p>Această Politică de Confidențialitate stabilește cadrul legal și regulile prin care Nelo Browser (în calitate de furnizor al aplicației) colectează, stochează, utilizează și protejează datele utilizatorilor săi, în conformitate cu legislația națională și internațională aplicabilă privind protecția datelor cu caracter personal.</p>
+<h3>1. Baza Legală a Prelucrării Datelor (Conformitate GDPR și Legislație Internațională)</h3>
+<p>Deoarece Nelo Browser este o aplicație disponibilă la nivel internațional, prelucrarea oricăror informații respectă următoarele cadre legislative:</p>
+<p>• Regulamentul General privind Protecția Datelor (GDPR – Regulamentul UE 2016/679): Pentru utilizatorii din Uniunea Europeană și Spațiul Economic European (SEE), datele sunt prelucrate strict pe baza consimțământului dumneavoastră explicit (atunci când ne contactați) și a interesului legitim de a menține securitatea și funcționalitatea aplicației.</p>
+<p>• Legislația privind protecția consumatorilor și a datelor din alte jurisdicții (ex. CCPA/CPRA pentru utilizatorii din California, SUA): Nelo Browser nu vinde și nu închiriază datele personale ale utilizatorilor către terți, indiferent de țara din care accesați aplicația.</p>
+<h3>2. Tipuri de Informații Colectate</h3>
+<p>Nelo Browser aplică principiul minimizării datelor: colectăm doar strictul necesar.</p>
+<p>• Date de contact furnizate voluntar: Atunci când solicitați asistență tehnică, raportați o eroare sau trimiteți sugestii, colectăm datele pe care ni le transmiteți direct prin canalele oficiale: adresa de e-mail (andreiionut201567@gmail.com) sau numărul de telefon utilizat pe WhatsApp (+40769896665).</p>
+<p>• Date tehnice și stocare locală: Browserul poate salva local, direct pe dispozitivul dumneavoastră, setări de preferințe, module cookie sau fișiere cache necesare pentru încărcarea rapidă a paginilor web. Nelo Browser nu colectează, nu transmite și nu stochează istoricul dumneavoastră de navigare, parolele salvate sau datele introduse în formulare pe servere externe.</p>
+<p>• Date anonime de diagnosticare: În cazul unei erori tehnice (crash), sistemul de operare al dispozitivului poate genera rapoarte anonime despre modelul telefonului și versiunea sistemului de operare, fără a include date care să vă identifice personal.</p>
+<h3>3. Scopul Utilizării Informațiilor</h3>
+<p>Informațiile menționate sunt utilizate exclusiv pentru:</p>
+<p>• Furnizarea de suport tehnic rapid și personalizat prin WhatsApp sau Gmail.</p>
+<p>• Identificarea și remedierea erorilor tehnice pentru a îmbunătăți viteza, stabilitatea și securitatea aplicației Nelo Browser.</p>
+<p>• Respectarea obligațiilor legale aplicabile și prevenirea utilizării abuzive sau frauduloase a aplicației.</p>
+<h3>4. Drepturile Dumneavoastră Legale (Conform GDPR)</h3>
+<p>În calitate de utilizator, beneficiați de următoarele drepturi garantate prin lege asupra datelor pe care ni le-ați furnizat prin corespondența de suport:</p>
+<p>• Dreptul de acces: Puteți solicita o copie a datelor de contact sau a mesajelor pe care ni le-ați trimis.</p>
+<p>• Dreptul la rectificare: Puteți cere corectarea oricăror informații inexacte.</p>
+<p>• Dreptul la ștergere („Dreptul de a fi uitat”): Puteți solicita ștergerea definitivă a conversațiilor și a datelor dumneavoastră de contact din evidențele noastre de suport.</p>
+<p>• Dreptul la restricționarea prelucrării și dreptul la opoziție: Vă puteți opune oricând prelucrării datelor dumneavoastră.</p>
+<p>• Dreptul de a depune o plângere: Dacă considerați că drepturile dumneavoastră au fost încălcate, aveți dreptul de a depune o plângere la autoritatea națională de supraveghere a prelucrării datelor cu caracter personal (în România, aceasta este ANSPDCP – Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal).</p>
+<h3>5. Protecția Minorilor (Conformitate COPPA și GDPR-K)</h3>
+<p>Nelo Browser respectă legislația privind protecția online a copiilor (inclusiv COPPA la nivel internațional și articolul 8 din GDPR). Aplicația nu colectează cu bună știință date cu caracter personal de la copii cu vârsta sub 13 ani (sau sub 16 ani, în funcție de legislația națională aplicabilă) fără acordul verificabil al părinților sau al tutorelui legal. Dacă sunteți părinte sau tutore și observați că un minor ne-a furnizat date de contact prin WhatsApp sau Gmail, vă rugăm să ne contactați imediat pentru a le șterge.</p>
+<h3>6. Servicii Terțe și Link-uri Externe</h3>
+<p>Nelo Browser funcționează ca un instrument de accesare a internetului. Atunci când navigați pe diverse site-uri web sau utilizați motoare de căutare integrate, vă supuneți politicilor de confidențialitate și termenilor de utilizare ai acelor site-uri terțe. Nu ne asumăm responsabilitatea pentru practicile de confidențialitate ale paginilor web externe accesate prin intermediul browserului.</p>
+<h3>7. Păstrarea și Securitatea Datelor</h3>
+<p>• Perioada de păstrare: Mesajele și datele de contact primite pe Gmail sau WhatsApp sunt păstrate doar atât timp cât este necesar pentru rezolvarea solicitării dumneavoastră de suport, după care pot fi șterse periodic.</p>
+<p>• Măsuri de securitate: Aplicăm măsuri tehnice și organizatorice adecvate pentru a proteja comunicările și datele împotriva accesului neautorizat, pierderii sau divulgării.</p>
+<h3>8. Modificări ale Politicii de Confidențialitate</h3>
+<p>Ne rezervăm dreptul de a actualiza această Politică de Confidențialitate pentru a reflecta modificările legislative sau îmbunătățirile aduse aplicației. Orice actualizare va intra în vigoare imediat după publicarea versiunii revizuite, însoțită de noua dată a actualizării.</p>
+<h3>9. Date de Contact ale Operatorului</h3>
+<p>Pentru orice întrebări legate de această Politică de Confidențialitate sau pentru exercitarea drepturilor dumneavoastră legale, ne puteți contacta prin următoarele canale oficiale:</p>
+<p>• Suport WhatsApp (exclusiv mesaje): +40769896665</p>
+<p>• E-mail oficial (Gmail): andreiionut201567@gmail.com</p>
+<h3>Termeni și Condiții de Utilizare (Clauze Suplimentare Recomandate)</h3>
+<p>Pentru o protecție juridică completă a aplicației tale, este recomandat să incluzi și o secțiune scurtă de Termeni și Condiții (sau să o publici separat), care acoperă aspecte precum drepturile de autor și limitarea răspunderii:</p>
+<p>• Proprietate Intelectuală și Drepturi de Autor: Numele Nelo Browser, logo-ul, designul interfeței, codul sursă și toate elementele grafice ale aplicației sunt protejate de legile naționale și internaționale privind drepturile de autor (Legea nr. 8/1996 în România și tratatele internaționale WIPO). Este strict interzisă copierea, modificarea, decompilarea, distribuirea neautorizată sau reproducerea aplicației ori a conținutului acesteia fără acordul scris al dezvoltatorului.</p>
+<p>• Utilizare Acceptabilă: Utilizatorii se obligă să folosească Nelo Browser exclusiv în scopuri legale. Este interzisă utilizarea aplicației pentru a accesa, distribui sau facilita conținut ilegal, malware, atacuri cibernetice sau orice activitate care încalcă legile în vigoare.</p>
+<p>• Limitarea Răspunderii: Aplicația este furnizată „ca atare” (as is). Dezvoltatorul nu garantează că serviciul va fi lipsit de întreruperi sau erori și nu este responsabil pentru conținutul, virușii sau daunele rezultate din accesarea site-urilor web terțe prin intermediul browserului.</p>
 ]]></string>
+    <string name="menu_shield">Security</string>
 </resources>

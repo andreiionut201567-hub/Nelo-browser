@@ -35,6 +35,14 @@
             android:textSize="13sp" />
     </LinearLayout>
 
+    <ImageView
+        android:id="@+id/tabLock"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_lock"
+        android:visibility="gone" />
+
     <ImageButton
         android:id="@+id/tabClose"
         android:layout_width="48dp"
