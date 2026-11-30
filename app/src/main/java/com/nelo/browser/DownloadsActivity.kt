@@ -61,7 +61,7 @@ class DownloadsActivity : AppCompatActivity() {
             val iTitle = c.getColumnIndex(DownloadManager.COLUMN_TITLE)
             val iStatus = c.getColumnIndex(DownloadManager.COLUMN_STATUS)
             val iTotal = c.getColumnIndex(DownloadManager.COLUMN_TOTAL_SIZE_BYTES)
-            val iSoFar = c.getColumnIndex(DownloadManager.COLUMN_BYTES_SO_FAR)
+            val iSoFar = c.getColumnIndex(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR)
             while (c.moveToNext()) {
                 count++
                 val id = c.getLong(iId)
