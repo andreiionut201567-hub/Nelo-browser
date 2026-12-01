@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nelo Browser</string>
+    <string name="home_tag">Rapid. Privat. Fluid.</string>
+    <string name="home_search">Caută cu %1$s</string>
+    <string name="hint_address">Caută cu %1$s sau scrie o adresă</string>
+    <string name="searching">Caut…</string>
+    <string name="offline_title">Ești offline</string>
+    <string name="offline_text">Verifică conexiunea. Reîncarc pagina imediat ce revii online.</string>
+    <string name="error_title">Nu pot deschide pagina</string>
+    <string name="error_ssl">Conexiunea nu este sigură, așa că Nelo a blocat pagina.</string>
+    <string name="err_https_only">Site-ul nu are conexiune securizată, așa că modul doar HTTPS l-a blocat.</string>
+    <string name="retry">Încearcă din nou</string>
+    <string name="new_tab">Filă nouă</string>
+    <string name="tabs">File</string>
+    <string name="reload">Reîncarcă</string>
+    <string name="back">Înapoi</string>
+    <string name="forward">Înainte</string>
+    <string name="home">Acasă</string>
+    <string name="menu">Meniu</string>
+    <string name="close">Închide</string>
+    <string name="cancel">Anulează</string>
+    <string name="ok">OK</string>
+    <string name="clear">Șterge</string>
+    <string name="download">Descarcă</string>
+    <string name="unlock">Deblochează</string>
+    <string name="unlock_title">Deblochează Nelo</string>
+    <string name="locked_title">Nelo este blocat</string>
+    <string name="locked_text">Deblochează cu amprenta, fața sau blocarea ecranului ca să continui.</string>
+    <string name="cleared_title">Totul e curat</string>
+    <string name="cleared_text">Cookie-urile, cache-ul și datele site-urilor au fost șterse de pe dispozitiv.</string>
+    <string name="clear_confirm_title">Ștergi datele de navigare?</string>
+    <string name="clear_confirm_text">Cookie-urile, cache-ul și datele site-urilor vor fi șterse de pe acest dispozitiv.</string>
+    <string name="menu_downloads">Descărcări</string>
+    <string name="menu_settings">Setări</string>
+    <string name="menu_about">Despre Nelo</string>
+    <string name="menu_policy">Politica de confidențialitate</string>
+    <string name="menu_turbo">Mod Turbo</string>
+    <string name="menu_turbo_sub">Sare peste imagini pentru pagini mai ușoare și mai rapide</string>
+    <string name="menu_security">Nivel de securitate</string>
+    <string name="menu_security_sub">Alege cât de strict este Nelo</string>
+    <string name="menu_clear">Șterge datele de navigare</string>
+    <string name="new_incognito">Filă incognito nouă</string>
+    <string name="incognito_sub">Nu se salvează nimic: fără istoric, cookie-uri sau cache</string>
+    <string name="incognito_title">Incognito</string>
+    <string name="incognito_tag">Nu se salvează nimic în această filă.</string>
+    <string name="incognito_label">Incognito</string>
+    <string name="incognito_note">Filele incognito folosesc un profil separat, temporar, care se șterge când închizi fila. Capturile de ecran sunt blocate în aceste file. Furnizorul de internet și site-urile vizitate pot vedea în continuare activitatea.</string>
+    <string name="clear_now_sub">Șterge acum cookie-urile, cache-ul și datele site-urilor</string>
+    <string name="menu_translate">Traduce pagina</string>
+    <string name="menu_show_original">Arată originalul</string>
+    <string name="menu_desktop">Versiunea desktop</string>
+    <string name="menu_adblock_site">Blocare reclame pentru acest site</string>
+    <string name="kid_tag">Modul copil este activ.</string>
+    <string name="turbo_on_title">Modul Turbo este activ</string>
+    <string name="turbo_on_text">Imaginile sunt sărite ca paginile să se încarce mai ușor și mai rapid. Îl poți opri oricând.</string>
+    <string name="shield_title">Securitate: %1$s</string>
+    <string name="shield_text">Nelo trece site-urile pe HTTPS, blochează cookie-urile terțe, blochează reclamele și urmăritoarele și trimite semnale Do Not Track, în funcție de nivel.</string>
+    <string name="security_settings">Setări de securitate</string>
+    <string name="http_title">Pagina nu este sigură</string>
+    <string name="http_text">Conexiunea cu acest site nu este criptată. Oricine din rețea ar putea citi sau modifica ce trimiți. Nu introduce parole sau date personale aici.</string>
+    <string name="level_custom">Personalizat</string>
+    <string name="level_std">Standard</string>
+    <string name="level_std_sub">Protecție de bază, blocare reclame activă</string>
+    <string name="level_enh">Îmbunătățit</string>
+    <string name="level_enh_sub">HTTPS întâi, cookie-uri terțe blocate, Do Not Track</string>
+    <string name="level_strict">Strict</string>
+    <string name="level_strict_sub">Doar HTTPS, istoric șters la ieșire, blocare mai puternică</string>
+    <string name="level_max">Maxim</string>
+    <string name="level_max_sub">Strict și JavaScript oprit. Unele pagini pot să nu funcționeze.</string>
+    <string name="level_custom_note">Setările tale sunt personalizate. Alege un nivel de mai sus ca să le resetezi.</string>
+    <string name="risk_title">Site periculos blocat</string>
+    <string name="risk_text">Google Safe Browsing a marcat această pagină ca %1$s. Nelo a oprit-o ca să-ți protejeze dispozitivul.</string>
+    <string name="back_safety">Înapoi, în siguranță</string>
+    <string name="threat_malware">malware</string>
+    <string name="threat_phishing">un site de phishing</string>
+    <string name="threat_unwanted">software nedorit</string>
+    <string name="threat_other">un risc de securitate</string>
+    <string name="dl_risky_title">Fișier riscant</string>
+    <string name="dl_risky_text">„%1$s” poate rula cod pe telefon. Descarc-o doar dacă ai încredere în site-ul de unde vine.</string>
+    <string name="dl_anyway">Descarcă oricum</string>
+    <string name="dl_ask_title">Descarci fișierul?</string>
+    <string name="dl_http_title">Descărcare blocată</string>
+    <string name="dl_http_text">Fișierul vine printr-o conexiune nesecurizată, pe care Nelo o blochează. Poți schimba asta din Setări → Protecție.</string>
+    <string name="download_started">Se descarcă %1$s</string>
+    <string name="download_failed">Nu am putut porni descărcarea</string>
+    <string name="dl_failed">Eșuat</string>
+    <string name="dl_paused">Pus pe pauză</string>
+    <string name="dl_progress">%1$d%%</string>
+    <string name="dl_pending">Pornește…</string>
+    <string name="dl_empty">Nicio descărcare încă. Fișierele descărcate apar aici.</string>
+    <string name="kid_block_title">Blocat de modul copil</string>
+    <string name="kid_block_text">Acest conținut nu este permis în modul copil. Un adult poate opri modul copil din Setări, după deblocare cu amprenta sau blocarea ecranului.</string>
+    <string name="kid_need_lock">Configurează mai întâi amprenta sau blocarea ecranului pe telefon, ca modul copil să poată fi protejat.</string>
+    <string name="adult_title">Conținut pentru adulți</string>
+    <string name="adult_text">„%1$s” poate conține conținut pentru adulți sau deranjant. Ai peste 18 ani și vrei să continui?</string>
+    <string name="adult_yes">Da, am peste 18 ani</string>
+    <string name="adult_no">Nu, înapoi</string>
+    <string name="incog_unsupported_title">Incognito nu este disponibil</string>
+    <string name="incog_unsupported_text">Android System WebView nu acceptă profiluri private separate. Actualizează WebView din Play Store și încearcă din nou.</string>
+    <string name="lock_need_setup">Configurează mai întâi amprenta, fața sau blocarea ecranului pe telefon.</string>
+    <string name="translate_title">Traduce această pagină</string>
+    <string name="translate_text">Adresa paginii este trimisă către Google Translate ca să traducă pagina. Nelo nu o stochează.</string>
+    <string name="translate_choose">Alege limba</string>
+    <string name="translate_to">Traduce în</string>
+    <string name="tab_lock">Blochează fila</string>
+    <string name="tab_unlock_remove">Scoate blocarea filei</string>
+    <string name="close_tab">Închide fila</string>
+    <string name="group_add">Adaugă în grup</string>
+    <string name="group_change">Mută în alt grup</string>
+    <string name="group_remove">Scoate din grup</string>
+    <string name="group_new">Grup nou</string>
+    <string name="group_name">Numele grupului</string>
+    <string name="group_choose">Alege un grup</string>
+    <string name="group_default">Grupul %1$d</string>
+    <string name="tabs_hint">Ține apăsat pe o filă pentru opțiuni: grupuri, blocare sau închidere.</string>
+    <string name="groups_note">Grupurile țin împreună filele înrudite. Cu „Restabilește filele” activ, filele și grupurile revin când redeschizi Nelo.</string>
+    <string name="about_title">Despre</string>
+    <string name="about_version">Versiunea %1$s</string>
+    <string name="about_desc">Un browser rapid, securizat și fluid, care caută cu Google.</string>
+    <string name="about_disclaimer_title">Declarație de neafiliere</string>
+    <string name="about_disclaimer">Nelo Browser este un produs independent. Nu este dezvoltat, sponsorizat, afiliat sau aprobat de Google LLC. „Google” este o marcă înregistrată a Google LLC.</string>
+    <string name="set_general">General</string>
+    <string name="set_general_sub">Mascotă, mod Turbo, resetare</string>
+    <string name="set_layout">Aspect</string>
+    <string name="set_layout_sub">Poziția barei de adrese și a navigării</string>
+    <string name="set_fonts">Fonturi și text</string>
+    <string name="set_fonts_sub">Fontul interfeței, fontul paginilor, mărimea textului</string>
+    <string name="set_search">Motor de căutare</string>
+    <string name="set_search_sub">Google, Bing, DuckDuckGo și altele</string>
+    <string name="set_language">Limbă</string>
+    <string name="set_language_sub">Limba aplicației și traducerea paginilor</string>
+    <string name="set_security">Securitate</string>
+    <string name="set_security_sub">Niveluri: de la Standard la Maxim, plus opțiuni avansate</string>
+    <string name="set_protection">Protecție împotriva malware și riscurilor</string>
+    <string name="set_protection_sub">Avertizări pentru fișiere și site-uri riscante</string>
+    <string name="set_adblock">Blocare reclame</string>
+    <string name="set_adblock_sub">Blochează reclamele și urmăritoarele pe dispozitiv</string>
+    <string name="set_kid">Mod copil</string>
+    <string name="set_kid_sub">Blochează conținutul nepotrivit, protejat de blocarea telefonului</string>
+    <string name="set_privacy">Confidențialitate și incognito</string>
+    <string name="set_privacy_sub">Incognito, ștergere date la ieșire</string>
+    <string name="set_lock">Blocare aplicație</string>
+    <string name="set_lock_sub">Amprentă, față sau blocarea ecranului</string>
+    <string name="set_downloads">Descărcări</string>
+    <string name="set_downloads_sub">Doar pe Wi-Fi, întreabă înainte de descărcare</string>
+    <string name="set_tabs">File și grupuri</string>
+    <string name="set_tabs_sub">Restabilește filele după repornire</string>
+    <string name="sec_info">Informații</string>
+    <string name="sec_mascot">Mascota</string>
+    <string name="sec_speed">Viteză</string>
+    <string name="sec_reset">Resetare</string>
+    <string name="sec_level">Nivel de securitate</string>
+    <string name="sec_advanced">Avansat</string>
+    <string name="sec_warnings">Avertizări</string>
+    <string name="sec_adult">Conținut pentru adulți</string>
+    <string name="sec_data">Date</string>
+    <string name="idle_delay">Mascota adoarme după</string>
+    <string name="never">Niciodată</string>
+    <string name="reset_all">Resetează toate setările</string>
+    <string name="reset_all_sub">Revine la valorile implicite</string>
+    <string name="reset_confirm">Toate setările Nelo revin la valorile implicite. Datele de navigare nu se șterg.</string>
+    <string name="reset_yes">Resetează</string>
+    <string name="bar_position">Poziția barei</string>
+    <string name="bar_top">Sus</string>
+    <string name="bar_top_sub">Bara de adrese sus, ca la majoritatea browserelor</string>
+    <string name="bar_bottom">Jos</string>
+    <string name="bar_bottom_sub">Bara de adrese și navigarea jos, mai ușor de atins</string>
+    <string name="font_ui">Fontul interfeței</string>
+    <string name="font_web">Fontul paginilor</string>
+    <string name="font_default">Implicit</string>
+    <string name="text_size">Mărimea textului</string>
+    <string name="font_note">Fontul paginilor se aplică doar paginilor care nu își setează propriul font. Mărimea textului se aplică întregii pagini.</string>
+    <string name="search_engine">Motor de căutare</string>
+    <string name="safe_supported">Căutare sigură disponibilă</string>
+    <string name="search_note">Cu modul copil activ, se folosesc doar motoare cu căutare sigură; implicit, Google.</string>
+    <string name="lang_app">Limba aplicației</string>
+    <string name="lang_system">Sistem</string>
+    <string name="lang_translate">Traduce paginile în</string>
+    <string name="lang_auto">Întreabă de fiecare dată</string>
+    <string name="translate_note">Folosește „Traduce pagina” din meniu. Adresa paginii este trimisă către Google Translate.</string>
+    <string name="https_first">HTTPS întâi</string>
+    <string name="https_first_sub">Trece adresele http:// pe https://</string>
+    <string name="https_only">Doar HTTPS</string>
+    <string name="https_only_sub">Blochează site-urile fără conexiune securizată</string>
+    <string name="block_tp">Blochează cookie-urile terțe</string>
+    <string name="block_tp_sub">Oprește multe urmăritoare care te urmăresc între site-uri</string>
+    <string name="dnt">Do Not Track</string>
+    <string name="dnt_sub">Trimite semnalele Do Not Track și Global Privacy Control</string>
+    <string name="js_on">JavaScript</string>
+    <string name="js_on_sub">Oprește-l pentru pagini mai simple și mai sigure (unele pot să nu funcționeze)</string>
+    <string name="clear_exit">Șterge datele la ieșire</string>
+    <string name="clear_exit_sub">Șterge cookie-urile, cache-ul și datele site-urilor când închizi Nelo</string>
+    <string name="protect_intro">Nelo folosește Google Safe Browsing ca să te avertizeze despre malware, phishing și software nedorit. Protecția este activă implicit.</string>
+    <string name="protect_note">Nelo nu poate scana singur fișierele pentru viruși. Instalează aplicații doar din surse de încredere.</string>
+    <string name="risk_warn">Avertizări de risc</string>
+    <string name="risk_warn_sub">Avertizează înainte de fișiere riscante și pagini HTTP</string>
+    <string name="dl_https_only">Blochează descărcările nesecurizate</string>
+    <string name="dl_https_only_sub">Nu descărca fișiere de pe http://</string>
+    <string name="adblock_on">Blocare reclame</string>
+    <string name="adblock_on_sub">Blochează reclamele, urmăritoarele și scripturile pop-up</string>
+    <string name="adblock_count">Blocate până acum: %1$d</string>
+    <string name="adblock_note">Poți opri blocarea reclamelor pentru un singur site din meniu. Reclamele servite din același domeniu ca pagina nu pot fi blocate.</string>
+    <string name="kid_mode">Mod copil</string>
+    <string name="kid_mode_sub">Blochează site-urile pentru adulți și jocurile de noroc</string>
+    <string name="kid_note">În modul copil: filele incognito se închid, descărcările riscante sunt blocate, blocarea reclamelor este activă, iar setările se deschid doar după deblocare cu amprenta sau blocarea ecranului. Filtrarea nu este perfectă; supraveghează copiii mici.</string>
+    <string name="adult_warn">Avertisment pentru site-uri pentru adulți</string>
+    <string name="adult_warn_sub">Cere confirmarea de 18+ înainte de site-urile pentru adulți</string>
+    <string name="app_lock">Blochează Nelo</string>
+    <string name="app_lock_sub">Cere amprenta, fața sau blocarea ecranului</string>
+    <string name="lock_after">Blochează după</string>
+    <string name="immediately">Imediat</string>
+    <string name="lock_note">Nelo folosește blocarea telefonului. Nelo nu vede și nu stochează amprenta sau fața ta.</string>
+    <string name="dl_wifi">Doar pe Wi-Fi</string>
+    <string name="dl_wifi_sub">Pornește descărcările doar pe Wi-Fi</string>
+    <string name="dl_ask">Întreabă înainte de descărcare</string>
+    <string name="dl_ask_sub">Arată o confirmare pentru fiecare fișier</string>
+    <string name="restore_tabs">Restabilește filele</string>
+    <string name="restore_tabs_sub">Redeschide filele și grupurile după repornire</string>
+    <string name="policy_title">Politica de confidențialitate</string>
+    <string name="policy_html"><![CDATA[
+<p><i>Data ultimei actualizări: 30 noiembrie 2026</i></p>
+<p>Această Politică de Confidențialitate stabilește cadrul legal și regulile prin care Nelo Browser (în calitate de furnizor al aplicației) colectează, stochează, utilizează și protejează datele utilizatorilor săi, în conformitate cu legislația națională și internațională aplicabilă privind protecția datelor cu caracter personal.</p>
+<h3>1. Baza Legală a Prelucrării Datelor (Conformitate GDPR și Legislație Internațională)</h3>
+<p>Deoarece Nelo Browser este o aplicație disponibilă la nivel internațional, prelucrarea oricăror informații respectă următoarele cadre legislative:</p>
+<p>• Regulamentul General privind Protecția Datelor (GDPR – Regulamentul UE 2016/679): Pentru utilizatorii din Uniunea Europeană și Spațiul Economic European (SEE), datele sunt prelucrate strict pe baza consimțământului dumneavoastră explicit (atunci când ne contactați) și a interesului legitim de a menține securitatea și funcționalitatea aplicației.</p>
+<p>• Legislația privind protecția consumatorilor și a datelor din alte jurisdicții (ex. CCPA/CPRA pentru utilizatorii din California, SUA): Nelo Browser nu vinde și nu închiriază datele personale ale utilizatorilor către terți, indiferent de țara din care accesați aplicația.</p>
+<h3>2. Tipuri de Informații Colectate</h3>
+<p>Nelo Browser aplică principiul minimizării datelor: colectăm doar strictul necesar.</p>
+<p>• Date de contact furnizate voluntar: Atunci când solicitați asistență tehnică, raportați o eroare sau trimiteți sugestii, colectăm datele pe care ni le transmiteți direct prin canalele oficiale: adresa de e-mail (andreiionut201567@gmail.com) sau numărul de telefon utilizat pe WhatsApp (+40769896665).</p>
+<p>• Date tehnice și stocare locală: Browserul poate salva local, direct pe dispozitivul dumneavoastră, setări de preferințe, module cookie sau fișiere cache necesare pentru încărcarea rapidă a paginilor web. Nelo Browser nu colectează, nu transmite și nu stochează istoricul dumneavoastră de navigare, parolele salvate sau datele introduse în formulare pe servere externe.</p>
+<p>• Date anonime de diagnosticare: În cazul unei erori tehnice (crash), sistemul de operare al dispozitivului poate genera rapoarte anonime despre modelul telefonului și versiunea sistemului de operare, fără a include date care să vă identifice personal.</p>
+<h3>3. Scopul Utilizării Informațiilor</h3>
+<p>Informațiile menționate sunt utilizate exclusiv pentru:</p>
+<p>• Furnizarea de suport tehnic rapid și personalizat prin WhatsApp sau Gmail.</p>
+<p>• Identificarea și remedierea erorilor tehnice pentru a îmbunătăți viteza, stabilitatea și securitatea aplicației Nelo Browser.</p>
+<p>• Respectarea obligațiilor legale aplicabile și prevenirea utilizării abuzive sau frauduloase a aplicației.</p>
+<h3>4. Drepturile Dumneavoastră Legale (Conform GDPR)</h3>
+<p>În calitate de utilizator, beneficiați de următoarele drepturi garantate prin lege asupra datelor pe care ni le-ați furnizat prin corespondența de suport:</p>
+<p>• Dreptul de acces: Puteți solicita o copie a datelor de contact sau a mesajelor pe care ni le-ați trimis.</p>
+<p>• Dreptul la rectificare: Puteți cere corectarea oricăror informații inexacte.</p>
+<p>• Dreptul la ștergere („Dreptul de a fi uitat”): Puteți solicita ștergerea definitivă a conversațiilor și a datelor dumneavoastră de contact din evidențele noastre de suport.</p>
+<p>• Dreptul la restricționarea prelucrării și dreptul la opoziție: Vă puteți opune oricând prelucrării datelor dumneavoastră.</p>
+<p>• Dreptul de a depune o plângere: Dacă considerați că drepturile dumneavoastră au fost încălcate, aveți dreptul de a depune o plângere la autoritatea națională de supraveghere a prelucrării datelor cu caracter personal (în România, aceasta este ANSPDCP – Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal).</p>
+<h3>5. Protecția Minorilor (Conformitate COPPA și GDPR-K)</h3>
+<p>Nelo Browser respectă legislația privind protecția online a copiilor (inclusiv COPPA la nivel internațional și articolul 8 din GDPR). Aplicația nu colectează cu bună știință date cu caracter personal de la copii cu vârsta sub 13 ani (sau sub 16 ani, în funcție de legislația națională aplicabilă) fără acordul verificabil al părinților sau al tutorelui legal. Dacă sunteți părinte sau tutore și observați că un minor ne-a furnizat date de contact prin WhatsApp sau Gmail, vă rugăm să ne contactați imediat pentru a le șterge.</p>
+<h3>6. Servicii Terțe și Link-uri Externe</h3>
+<p>Nelo Browser funcționează ca un instrument de accesare a internetului. Atunci când navigați pe diverse site-uri web sau utilizați motoare de căutare integrate, vă supuneți politicilor de confidențialitate și termenilor de utilizare ai acelor site-uri terțe. Nu ne asumăm responsabilitatea pentru practicile de confidențialitate ale paginilor web externe accesate prin intermediul browserului.</p>
+<h3>7. Păstrarea și Securitatea Datelor</h3>
+<p>• Perioada de păstrare: Mesajele și datele de contact primite pe Gmail sau WhatsApp sunt păstrate doar atât timp cât este necesar pentru rezolvarea solicitării dumneavoastră de suport, după care pot fi șterse periodic.</p>
+<p>• Măsuri de securitate: Aplicăm măsuri tehnice și organizatorice adecvate pentru a proteja comunicările și datele împotriva accesului neautorizat, pierderii sau divulgării.</p>
+<h3>8. Modificări ale Politicii de Confidențialitate</h3>
+<p>Ne rezervăm dreptul de a actualiza această Politică de Confidențialitate pentru a reflecta modificările legislative sau îmbunătățirile aduse aplicației. Orice actualizare va intra în vigoare imediat după publicarea versiunii revizuite, însoțită de noua dată a actualizării.</p>
+<h3>9. Date de Contact ale Operatorului</h3>
+<p>Pentru orice întrebări legate de această Politică de Confidențialitate sau pentru exercitarea drepturilor dumneavoastră legale, ne puteți contacta prin următoarele canale oficiale:</p>
+<p>• Suport WhatsApp (exclusiv mesaje): +40769896665</p>
+<p>• E-mail oficial (Gmail): andreiionut201567@gmail.com</p>
+<h3>Termeni și Condiții de Utilizare (Clauze Suplimentare Recomandate)</h3>
+<p>Pentru o protecție juridică completă a aplicației tale, este recomandat să incluzi și o secțiune scurtă de Termeni și Condiții (sau să o publici separat), care acoperă aspecte precum drepturile de autor și limitarea răspunderii:</p>
+<p>• Proprietate Intelectuală și Drepturi de Autor: Numele Nelo Browser, logo-ul, designul interfeței, codul sursă și toate elementele grafice ale aplicației sunt protejate de legile naționale și internaționale privind drepturile de autor (Legea nr. 8/1996 în România și tratatele internaționale WIPO). Este strict interzisă copierea, modificarea, decompilarea, distribuirea neautorizată sau reproducerea aplicației ori a conținutului acesteia fără acordul scris al dezvoltatorului.</p>
+<p>• Utilizare Acceptabilă: Utilizatorii se obligă să folosească Nelo Browser exclusiv în scopuri legale. Este interzisă utilizarea aplicației pentru a accesa, distribui sau facilita conținut ilegal, malware, atacuri cibernetice sau orice activitate care încalcă legile în vigoare.</p>
+<p>• Limitarea Răspunderii: Aplicația este furnizată „ca atare” (as is). Dezvoltatorul nu garantează că serviciul va fi lipsit de întreruperi sau erori și nu este responsabil pentru conținutul, virușii sau daunele rezultate din accesarea site-urilor web terțe prin intermediul browserului.</p>
+]]></string>
+    <string name="menu_shield">Securitate</string>
+    <string name="sec_appearance">Temă</string>
+    <string name="theme_title">Temă</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Luminos</string>
+    <string name="theme_dark">Întunecat</string>
+    <string name="panic_sub">Închide toate filele și șterge acum datele de navigare</string>
+    <string name="panic_confirm_title">Ștergi rapid totul?</string>
+    <string name="panic_confirm_text">Toate filele se vor închide, iar cookie-urile, cache-ul și datele site-urilor vor fi șterse.</string>
+    <string name="onb_start">Continuă</string>
+    <string name="onb_default_title">Setezi Nelo ca browser implicit?</string>
+    <string name="onb_default_text">Linkurile din alte aplicații se vor deschide în Nelo. Poți schimba asta oricând din setările Android.</string>
+    <string name="onb_later">Nu acum, continuă</string>
+    <string name="about_follow">Urmărește Nelo</string>
+    <string name="about_social">Fondator: coloroslovertech\nhttps://www.tiktok.com/@coloroslovertech?_r=1&amp;_t=ZN-9Bq7mvYHscI\n\nCo-fondator: nuaris.0\nhttps://www.tiktok.com/@nuaris.0?_r=1&amp;_t=ZN-9Bq7lDRREUY\n\nCont TikTok: nelo.browser\nhttps://www.tiktok.com/@nelo.browser?_r=1&amp;_t=ZN-9Bq7ke3Xkwg</string>
+    <string name="onb_next">Înainte</string>
+    <string name="onb_skip">Omite</string>
+    <string name="onb_q_title">Setezi Nelo ca browser prestabilit?</string>
+    <string name="onb_q_text">Linkurile din alte aplicații se vor deschide în Nelo. Poți schimba asta oricând din setările Android.</string>
+    <string name="onb_yes">Da, prestabilit</string>
+    <string name="onb_no">Nu acum, continuă</string>
+    <string name="menu_panic">Panic: închide tot și șterge</string>
+    <string name="panic_title">Ștergi tot acum?</string>
+    <string name="panic_text">Toate filele se vor închide, iar cookie-urile, cache-ul și datele site-urilor vor fi șterse.</string>
+    <string name="panic_go">Șterge acum</string>
+    <string name="panic_done">Gata. Toate filele au fost închise și datele șterse.</string>
+    <string name="clean_links">Elimină urmărirea din linkuri</string>
+    <string name="clean_links_sub">Scoate părțile de tip utm_ și similare din adrese</string>
+    <string name="about_links"><![CDATA[Fondator: <a href="https://www.tiktok.com/@coloroslovertech?_r=1&amp;_t=ZN-9Bq7mvYHscI">@coloroslovertech</a><br>Co-fondator: <a href="https://www.tiktok.com/@nuaris.0?_r=1&amp;_t=ZN-9Bq7lDRREUY">@nuaris.0</a><br>TikTok: <a href="https://www.tiktok.com/@nelo.browser?_r=1&amp;_t=ZN-9Bq7ke3Xkwg">@nelo.browser</a>]]></string>
+</resources>
