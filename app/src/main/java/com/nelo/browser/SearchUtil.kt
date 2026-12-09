@@ -51,4 +51,5 @@ object SearchUtil {
         val safe = if (kid) (e.safe ?: "") else ""
         return e.url + URLEncoder.encode(s, "UTF-8") + safe
     }
+
 }

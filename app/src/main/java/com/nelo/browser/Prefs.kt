@@ -2,6 +2,7 @@ package com.nelo.browser
 
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.appcompat.app.AppCompatDelegate
 import kotlin.properties.ReadWriteProperty
 import kotlin.reflect.KProperty
 
@@ -10,12 +11,14 @@ class Prefs(context: Context) {
     val sp: SharedPreferences = context.getSharedPreferences("nelo", Context.MODE_PRIVATE)
 
     // Aspect
+    var theme by int("theme", 0)               // 0 sistem, 1 luminos, 2 întunecat
     var barBottom by bool("barBottom", false)
     var uiFont by str("uiFont", "")
     var webFont by str("webFont", "")
     var textZoom by int("textZoom", 100)
     var idleSec by int("idleSec", 25)
     var turbo by bool("turbo", false)
+    var onboarded by bool("onboarded", false)
 
     // Căutare / traducere
     var engine by str("engine", "google")
@@ -29,6 +32,7 @@ class Prefs(context: Context) {
     var dnt by bool("dnt", true)
     var js by bool("js", true)
     var clearOnExit by bool("clearOnExit", false)
+    var cleanLinks by bool("cleanLinks", true)
 
     // Protecție
     var riskWarn by bool("riskWarn", true)
@@ -53,9 +57,35 @@ class Prefs(context: Context) {
     var restoreTabs by bool("restoreTabs", false)
     var session by str("session", "")
 
+    // Hibernare file, culori adaptive, pagina de start
+    var hibernate by bool("hibernate", true)
+    var hibernateMin by int("hibernateMin", 10)
+    var adaptive by bool("adaptive", false)
+    var trackerToast by bool("trackerToast", true)
+    var wBookmarks by bool("wBookmarks", true)
+    var wPrivacy by bool("wPrivacy", true)
+    var wDownloads by bool("wDownloads", true)
+    var bookmarksJson by str("bookmarksJson", "[]")
+    var notesJson by str("notesJson", "{}")
+
+    var jsOffHosts: Set<String>
+        get() = sp.getStringSet("jsOffHosts", emptySet()) ?: emptySet()
+        set(v) { sp.edit().putStringSet("jsOffHosts", HashSet(v)).apply() }
+
     var allowHosts: Set<String>
         get() = sp.getStringSet("allowHosts", emptySet()) ?: emptySet()
         set(v) { sp.edit().putStringSet("allowHosts", HashSet(v)).apply() }
+
+    /** Aplică tema aleasă (sistem, luminos sau întunecat). */
+    fun applyTheme() {
+        AppCompatDelegate.setDefaultNightMode(
+            when (theme) {
+                1 -> AppCompatDelegate.MODE_NIGHT_NO
+                2 -> AppCompatDelegate.MODE_NIGHT_YES
+                else -> AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
+            }
+        )
+    }
 
     /** Aplică un nivel de securitate predefinit (1 Standard … 4 Maxim). */
     fun applyLevel(l: Int) {
@@ -69,7 +99,12 @@ class Prefs(context: Context) {
         if (l >= 3) adblock = true
     }
 
-    fun resetAll() { sp.edit().clear().apply() }
+    /** Resetează setările, dar păstrează faptul că a fost făcut startup-ul. */
+    fun resetAll() {
+        val done = onboarded
+        sp.edit().clear().apply()
+        onboarded = done
+    }
 
     private fun bool(k: String, d: Boolean) = object : ReadWriteProperty<Any?, Boolean> {
         override fun getValue(thisRef: Any?, property: KProperty<*>) = sp.getBoolean(k, d)

@@ -9,6 +9,7 @@ import android.widget.ImageButton
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.os.LocaleListCompat
@@ -46,6 +47,46 @@ class SettingsActivity : AppCompatActivity() {
     private lateinit var content: LinearLayout
     private lateinit var hero: MascotView
     private var page: Page? = null
+
+    private val exportLauncher = registerForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri != null) {
+            try {
+                contentResolver.openOutputStream(uri)?.use { it.write(Backup.export(prefs).toByteArray()) }
+                toast(R.string.export_done)
+            } catch (e: Exception) {
+                toast(R.string.io_failed)
+            }
+        }
+    }
+
+    private val importLauncher = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            try {
+                val text = contentResolver.openInputStream(uri)?.use { String(it.readBytes(), Charsets.UTF_8) } ?: ""
+                if (Backup.import(prefs, text)) {
+                    toast(R.string.import_done)
+                    prefs.applyTheme()
+                    render()
+                } else {
+                    toast(R.string.import_bad)
+                }
+            } catch (e: Exception) {
+                toast(R.string.io_failed)
+            }
+        }
+    }
+
+    private val bookmarksLauncher = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            try {
+                val text = contentResolver.openInputStream(uri)?.use { String(it.readBytes(), Charsets.UTF_8) } ?: ""
+                val n = Bookmarks.importHtml(prefs, text)
+                Toast.makeText(this, getString(R.string.import_bm_done, n), Toast.LENGTH_LONG).show()
+            } catch (e: Exception) {
+                toast(R.string.io_failed)
+            }
+        }
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -202,8 +243,31 @@ class SettingsActivity : AppCompatActivity() {
         valueRow(R.string.idle_delay, names[idx]) {
             listDialog(R.string.idle_delay, names, idx) { i -> prefs.idleSec = vals[i]; render() }
         }
+        section(R.string.sec_appearance)
+        val themeNames = listOf(getString(R.string.theme_system), getString(R.string.theme_light), getString(R.string.theme_dark))
+        valueRow(R.string.theme_title, themeNames[prefs.theme.coerceIn(0, 2)]) {
+            listDialog(R.string.theme_title, themeNames, prefs.theme.coerceIn(0, 2)) { i ->
+                prefs.theme = i
+                prefs.applyTheme()
+                render()
+            }
+        }
         section(R.string.sec_speed)
         switchRow(R.string.menu_turbo, R.string.menu_turbo_sub, prefs.turbo) { prefs.turbo = it }
+        section(R.string.sec_start)
+        switchRow(R.string.w_bookmarks_set, null, prefs.wBookmarks) { prefs.wBookmarks = it }
+        switchRow(R.string.w_privacy_set, null, prefs.wPrivacy) { prefs.wPrivacy = it }
+        switchRow(R.string.w_downloads_set, null, prefs.wDownloads) { prefs.wDownloads = it }
+        switchRow(R.string.tracker_toast, R.string.tracker_toast_sub, prefs.trackerToast) { prefs.trackerToast = it }
+        section(R.string.sec_backup)
+        actionRow(R.string.export_title, R.string.export_sub) { exportLauncher.launch("nelo-backup.json") }
+        actionRow(R.string.import_title, R.string.import_sub) {
+            importLauncher.launch(arrayOf("application/json", "text/plain", "application/octet-stream"))
+        }
+        actionRow(R.string.import_bm_title, R.string.import_bm_sub) {
+            bookmarksLauncher.launch(arrayOf("text/html", "text/plain", "application/octet-stream"))
+        }
+        note(R.string.import_note)
         section(R.string.sec_reset)
         actionRow(R.string.reset_all, R.string.reset_all_sub) {
             MaterialAlertDialogBuilder(this)
@@ -219,6 +283,8 @@ class SettingsActivity : AppCompatActivity() {
         section(R.string.bar_position)
         choiceRow(getString(R.string.bar_top), getString(R.string.bar_top_sub), !prefs.barBottom) { prefs.barBottom = false; render() }
         choiceRow(getString(R.string.bar_bottom), getString(R.string.bar_bottom_sub), prefs.barBottom) { prefs.barBottom = true; render() }
+        section(R.string.sec_colors)
+        switchRow(R.string.adaptive, R.string.adaptive_sub, prefs.adaptive) { prefs.adaptive = it }
     }
 
     private fun fonts() {
@@ -337,6 +403,7 @@ class SettingsActivity : AppCompatActivity() {
             finish()
         }
         section(R.string.sec_data)
+        switchRow(R.string.clean_links, R.string.clean_links_sub, prefs.cleanLinks) { prefs.cleanLinks = it }
         switchRow(R.string.clear_exit, R.string.clear_exit_sub, prefs.clearOnExit) { prefs.clearOnExit = it; prefs.level = 0 }
         actionRow(R.string.menu_clear, R.string.clear_now_sub) {
             startActivity(Intent(this, MainActivity::class.java).putExtra("wipe", true))
@@ -369,6 +436,14 @@ class SettingsActivity : AppCompatActivity() {
         switchRow(R.string.restore_tabs, R.string.restore_tabs_sub, prefs.restoreTabs) {
             prefs.restoreTabs = it
             if (!it) prefs.session = ""
+        }
+        section(R.string.sec_memory)
+        switchRow(R.string.hibernate, R.string.hibernate_sub, prefs.hibernate) { prefs.hibernate = it }
+        val mv = listOf(5, 10, 30, 60)
+        val mn = mv.map { getString(R.string.minutes_fmt, it) }
+        val mi = mv.indexOf(prefs.hibernateMin).let { if (it < 0) 1 else it }
+        valueRow(R.string.hibernate_after, mn[mi]) {
+            listDialog(R.string.hibernate_after, mn, mi) { i -> prefs.hibernateMin = mv[i]; render() }
         }
         note(R.string.groups_note)
     }

@@ -21,6 +21,9 @@ class Tab(val web: WebView, val incognito: Boolean) {
     var pending: String? = null  // adresă de încărcat la prima afișare (file restaurate)
     var translatedFrom: String? = null
     var mobileUa = ""
+    var lastActive = 0L          // ultima dată când fila a fost afișată (pentru hibernare)
+    @Volatile var blocked = 0    // reclame / urmăritoare blocate pe pagina curentă
+    var themeColor = 0           // culoarea paginii (meta theme-color), 0 = necunoscută
 }
 
 class Group(val id: Int, var name: String, val color: Int)
