@@ -82,10 +82,16 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <FrameLayout
-                android:id="@+id/webContainer"
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:id="@+id/swipe"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent">
+
+                <FrameLayout
+                    android:id="@+id/webContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
             <LinearLayout
                 android:id="@+id/homeLayer"
@@ -130,6 +136,13 @@
                     android:text="@string/home_search"
                     app:icon="@drawable/ic_search"
                     app:iconTint="@color/white" />
+
+                <LinearLayout
+                    android:id="@+id/homeWidgets"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:orientation="horizontal" />
             </LinearLayout>
 
             <LinearLayout

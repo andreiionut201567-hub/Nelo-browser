@@ -97,6 +97,34 @@
                     android:textColor="@color/ink" />
             </LinearLayout>
 
+            <TextView
+                style="@style/Nelo.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:textSize="18sp"
+                android:text="@string/about_follow" />
+
+            <TextView
+                android:id="@+id/aboutSocial"
+                style="@style/Nelo.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:autoLink="web"
+                android:linksClickable="true"
+                android:textColor="@color/ink"
+                android:textColorLink="@color/blue" />
+
+            <TextView
+                android:id="@+id/aboutLinks"
+                style="@style/Nelo.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:textColorLink="@color/blue" />
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnPolicy"
                 style="@style/Nelo.Button"
